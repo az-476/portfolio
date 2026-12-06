@@ -1,13 +1,14 @@
 ---
 layout: project
-title: Spaceship Design
-description: Just a spaceship that I designed
+title: Truss Design
+description: A pedestrian bridge truss design for the Ithaca community.
 technologies:
-  - SolidWorks
-  - Machining
+  - First Principles Analysis
+  - Design Drawings
+  - Notability
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/spaceship-design.jpg
-imagealt: Illustration of a boxy, faceted spacecraft with glowing blue thrusters and portholes, drifting past two moons
+image: /assets/images/truss-logo.jpg
+imagealt: Illustration of a simple truss.
 ---
 
 > 📄 **Example page.** Replace all of it with your own project. The Latin text below is
