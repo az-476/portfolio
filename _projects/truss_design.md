@@ -24,7 +24,7 @@ The designs constraints for the bridge were as follows:
 - Support Types: Pins & Rollers
 - Structural Configuration: A pin-jointed truss with symmetric about the bridge center line
 
-![testing a lot](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/profile-pic.jpg)
+![random words 2](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/media2.jpeg)
 
 *Note: All Appendixes are from Statics and Mechanics of Materials by Ferdinand P. Beer*
 
@@ -36,7 +36,7 @@ Time was spent investigating which pins of the truss would feel the external for
 
 Ultimately, a 7-lower-node (and subsequent 7-z-axis-beam config for load transfer to each pin on the two planar trusses on either side of the bridge), in the traditional Pratt Truss configuration was chosen, with inner vertical members in compression for the most part and inner diagonal members in tension.
 
-![media2](/assets/images/media2.jpeg)
+![random words](/assets/images/profile-pic.jpg)
 
 The truss was analyzed after establishing this initial architecture in a methodical approach. First, a rough order-of-magnitude calculation was conducted to establish what contribution the dead load of the truss would have. While in typical statics & mechanics of materials textbook problems we do not consider the weight of the members themselves in structural design, in the real world with far more complex relations between members, the dead load can have non-trivial consequences on things like beam bending, truss deflection, and additional tensile or compressive loads and stresses. Therefore, Euler's critical load formula is used as denoted by "P_cr" in the equation bank on top right. Rearranging the 2nd Moment of Area equation and assuming a rough maximum compressive load of 12 kN with our applied FoS of 2, a diameter of 0.03m is approximated for the compressive members. Through a similar process, 0.029m diameter is approximated for the truss members in tension. using the density of structura steel (further discussion on material trades below), and the quantity of diagonal and horizontal/vertical memebrs, the estimated weight of dead load was 2.4 kN per planar truss, and so instead of 15 kN of vertical traffic load distribued across the 5-non-supported pins of the truss, approximately 17.25 kN of vertical load be distributed across the pins. It is of note that this calculation simplifies all diagonal members as in compressive and all non-diagonal-members as in tension, so as to provide the most conservative estimate.
 
