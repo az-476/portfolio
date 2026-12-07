@@ -4,7 +4,7 @@ title: Truss Design
 description: A pedestrian bridge truss design for the Ithaca community.
 technologies:
   - First Principles Analysis
-  - Design Drawings
+  - Truss Design
 featured: false   # change to true to always show this project on your home page
 image: /assets/images/truss_cover.jpeg
 imagealt: Illustration of a simple truss.
