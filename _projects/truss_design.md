@@ -24,13 +24,8 @@ The designs constraints for the bridge were as follows:
 - Support Types: Pins & Rollers
 - Structural Configuration: A pin-jointed truss with symmetric about the bridge center line
 
-<img src="{{site.baseurl | prepend: site.url}}assets/media1.jpeg" alt="Untitled" />
+![media1]({{ site.url }}{{ site.baseurl }}/images/IMG_20231109_171049.jpg)
 
-![media1](/assets/images/media1.jpeg)
-
-![media1](/assets/images/media1.jpeg)
-
-![media1](/assets/images/media1.jpeg)
 *Note: All Appendixes are from Statics and Mechanics of Materials by Ferdinand P. Beer*
 
 The initial task was to learn more generally about truss design from scratch, therefore some time was spent some time researching real world truss bridges, especially more historic bridges (as well as why they are statistically less common in modern bridge infrastructure with the higher popularity of cable, suspension, and cantilever bridges). Simple 2D sketches and very minimalistic 3D sketches to get an idea of what the truss may look like.
