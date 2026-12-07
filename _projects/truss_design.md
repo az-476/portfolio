@@ -24,7 +24,7 @@ The designs constraints for the bridge were as follows:
 - Support Types: Pins & Rollers
 - Structural Configuration: A pin-jointed truss with symmetric about the bridge center line
 
-![random words 2](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/media2.jpeg)
+![media1](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/media1.jpeg)
 
 *Note: All Appendixes are from Statics and Mechanics of Materials by Ferdinand P. Beer*
 
