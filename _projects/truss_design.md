@@ -26,7 +26,7 @@ The designs constraints for the bridge were as follows:
 
 ![media1](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/media1.jpeg)
 
-*Note: All Appendixes are from Statics and Mechanics of Materials by Ferdinand P. Beer*
+*Note: All Appendices references are in Statics and Mechanics of Materials by Ferdinand P. Beer*
 
 The initial task was to learn more generally about truss design from scratch, therefore some time was spent some time researching real world truss bridges, especially more historic bridges (as well as why they are statistically less common in modern bridge infrastructure with the higher popularity of cable, suspension, and cantilever bridges). Simple 2D sketches and very minimalistic 3D sketches to get an idea of what the truss may look like.
 
