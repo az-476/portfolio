@@ -24,9 +24,7 @@ The designs constraints for the bridge were as follows:
 - Support Types: Pins & Rollers
 - Structural Configuration: A pin-jointed truss with symmetric about the bridge center line
 
-![image alt](https://raw.githubusercontent.com/az-476/portfolio/blob/4d885878cf234dcb522b0e6967037e49506a24e2/media%201.jpeg)
-
-![Banner](https://github.com/Uldur-hub/My-Portfolio/blob/main/assets/cyclistic.jpg)
+![banner](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/profile-pic.jpg)
 ![Banner](https://raw.githubusercontent.com/Uldur-hub/My-Portfolio/main/assets/cyclistic.jpg)
 
 *Note: All Appendixes are from Statics and Mechanics of Materials by Ferdinand P. Beer*
