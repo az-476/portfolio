@@ -1,12 +1,12 @@
 ---
 layout: project
 title: Air Conditioning Design
-description: A simple design comparison between r134a and r1234yf.
+description: A simple design comparison between r134a and r1234yf for automobile air conditioning.
 technologies:
   - First Principles Analysis
   - Thermodynamics
 featured: false   # change to true to always show this project on your home page
-image: /assets/images/truss_cover.jpeg
+image: /assets/images/air_condition_logo.jpg
 imagealt: Illustration of a simple air conditioner.
 ---
 
