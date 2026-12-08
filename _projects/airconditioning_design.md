@@ -25,10 +25,10 @@ A number of parameters are specified, dictating an analysis based on these fixed
 
 The R-1234yf analysis and final performance value comparisons given these design requirements and desired performance calculations are completed below. For efficiency and modularity in calculations, in the case that any other refrigerants were to be used and compared against either R-134a or R-1234yf, a spreadsheet, using Google Sheets, was created to rapidly calculate the % change between the hand-calculated refrigeration cycle's state and overall performance values.
 
-Based on the results, changing refrigerant may require changes to the compressor and expansion valve despite cooling capacity and evaporator temperature remaining unchanged due to the decreased volumetric flow rates calculated. Since the compressor displacement is lower when using R-1234yf, a smaller compressor (also requiring less work input) 
+Based on the results, changing refrigerant may require changes to the compressor and expansion valve despite cooling capacity and evaporator temperature remaining unchanged due to the decreased volumetric flow rates calculated. Since the compressor displacement is lower when using R-1234yf, a physically smaller compressor that also requires more work input (as seen in the spreadsheet calculations) would have to balance reducing the size but also providing more power (perhaps a faster spinning dynamic pump with greater RPM, which introduces it's own engineering challenges like balancing to prevent dangerous vibrational frequencies, structural loads on the pump, and perhaps specific cooling concerns).
 
 ![media06](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/media06.png)
 ![media07](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/media07.png)
-![media08](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/media08.png)
+![media09](https://raw.githubusercontent.com/az-476/portfolio/main/assets/images/media09.png)
 
 
